@@ -15,3 +15,25 @@ get api for attendance table
 app.get('/', function (req, res){
     res.json(record);
 })
+
+search Api
+
+app.get('/search', (req, res) => {
+    const filters = req.query;
+    const filteredUsers = data.filter(user => {
+      let isValid = true;
+      for (key in filters) {
+        console.log(key, user[key], filters[key]);
+        isValid = isValid && user[key] == filters[key];
+      }
+      return isValid;
+    });
+    res.send(filteredUsers);
+  });
+
+
+
+
+
+
+
