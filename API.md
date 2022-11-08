@@ -1,6 +1,6 @@
 1-login api
 
-app.post('/login', function (req, res) {}
+app.post('/login', function (req, res) {})
 
 2-get api for attendance table
 
