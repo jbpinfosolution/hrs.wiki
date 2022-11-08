@@ -1,35 +1,30 @@
-login api
+1-login api
 
-app.post('/login', function (req, res) {
+app.post('/login', function (req, res) {}
 
-     console.log(req.body);
-    if(req.body.email === "admin@gmail.com" &&
-    req.body.password === "12345678") {
-        res.send(JSON.stringify('success'));
-   } else {
-        res.send(JSON.stringify('invalid'));
-    }
-   })
+2-get api for attendance table
 
-get api for attendance table
-app.get('/', function (req, res){
-    res.json(record);
-})
+app.get('/attendancedata', (req, res) => {})
 
-search Api
+3-get api for report tbale
 
-app.get('/search', (req, res) => {
-    const filters = req.query;
-    const filteredUsers = data.filter(user => {
-      let isValid = true;
-      for (key in filters) {
-        console.log(key, user[key], filters[key]);
-        isValid = isValid && user[key] == filters[key];
-      }
-      return isValid;
-    });
-    res.send(filteredUsers);
-  });
+app.get('/reportdata', (req, res) => {})
+
+4-get api for search data
+
+app.get('/search', (req,res) => {})
+
+5-get api for short data
+
+app.get('/short' , (req,res) => {})
+
+6-post api for mark attendance
+
+app.post('/marlattendance', (req,res) => {})
+
+
+ 
+  
 
 
 
